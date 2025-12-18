@@ -14,7 +14,7 @@ export default function UserClient() {
     },[])
   return (
     <div>
-      <h2 className="font-bold text-center my-10 text-2xl">Fetching From Server</h2>
+      <h2 className="font-bold text-center my-10 text-2xl">Fetching From Client</h2>
  <div className="grid grid-cols-3 space-y-5">
        {
         data.map((user)=>(
